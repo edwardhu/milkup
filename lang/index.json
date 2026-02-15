@@ -1,4 +1,220 @@
 {
+  "shortcut_cat_inline": {
+    "zh-cn": "内联格式",
+    "ja": "インライン",
+    "ko": "인라인",
+    "ru": "Встроенный",
+    "en": "Inline",
+    "fr": "En ligne"
+  },
+  "shortcut_cat_block": {
+    "zh-cn": "块级格式",
+    "ja": "ブロック",
+    "ko": "블록",
+    "ru": "Блок",
+    "en": "Block",
+    "fr": "Bloc"
+  },
+  "shortcut_cat_insert": {
+    "zh-cn": "插入",
+    "ja": "挿入",
+    "ko": "삽입",
+    "ru": "Вставить",
+    "en": "Insert",
+    "fr": "Insérer"
+  },
+  "shortcut_cat_editor": {
+    "zh-cn": "编辑器操作",
+    "ja": "エディタ操作",
+    "ko": "편집기 작업",
+    "ru": "Действия редактора",
+    "en": "Editor Actions",
+    "fr": "Actions de l'éditeur"
+  },
+  "shortcut_act_toggleStrong": {
+    "zh-cn": "粗体",
+    "ja": "太字",
+    "ko": "굵게",
+    "ru": "Жирный",
+    "en": "Bold",
+    "fr": "Gras"
+  },
+  "shortcut_act_toggleEmphasis": {
+    "zh-cn": "斜体",
+    "ja": "斜体",
+    "ko": "기울임꼴",
+    "ru": "Курсив",
+    "en": "Italic",
+    "fr": "Italique"
+  },
+  "shortcut_act_toggleCodeInline": {
+    "zh-cn": "行内代码",
+    "ja": "インラインコード",
+    "ko": "인라인 코드",
+    "ru": "Встроенный код",
+    "en": "Inline Code",
+    "fr": "Code en ligne"
+  },
+  "shortcut_act_toggleStrikethrough": {
+    "zh-cn": "删除线",
+    "ja": "取り消し線",
+    "ko": "취소선",
+    "ru": "Зачеркнутый",
+    "en": "Strikethrough",
+    "fr": "Barré"
+  },
+  "shortcut_act_toggleHighlight": {
+    "zh-cn": "高亮",
+    "ja": "ハイライト",
+    "ko": "강조",
+    "ru": "Выделение",
+    "en": "Highlight",
+    "fr": "Surligner"
+  },
+  "shortcut_act_setHeading1": {
+    "zh-cn": "一级标题",
+    "ja": "見出し 1",
+    "ko": "제목 1",
+    "ru": "Заголовок 1",
+    "en": "Heading 1",
+    "fr": "Titre 1"
+  },
+  "shortcut_act_setHeading2": {
+    "zh-cn": "二级标题",
+    "ja": "見出し 2",
+    "ko": "제목 2",
+    "ru": "Заголовок 2",
+    "en": "Heading 2",
+    "fr": "Titre 2"
+  },
+  "shortcut_act_setHeading3": {
+    "zh-cn": "三级标题",
+    "ja": "見出し 3",
+    "ko": "제목 3",
+    "ru": "Заголовок 3",
+    "en": "Heading 3",
+    "fr": "Titre 3"
+  },
+  "shortcut_act_setHeading4": {
+    "zh-cn": "四级标题",
+    "ja": "見出し 4",
+    "ko": "제목 4",
+    "ru": "Заголовок 4",
+    "en": "Heading 4",
+    "fr": "Titre 4"
+  },
+  "shortcut_act_setHeading5": {
+    "zh-cn": "五级标题",
+    "ja": "見出し 5",
+    "ko": "제목 5",
+    "ru": "Заголовок 5",
+    "en": "Heading 5",
+    "fr": "Titre 5"
+  },
+  "shortcut_act_setHeading6": {
+    "zh-cn": "六级标题",
+    "ja": "見出し 6",
+    "ko": "제목 6",
+    "ru": "Заголовок 6",
+    "en": "Heading 6",
+    "fr": "Titre 6"
+  },
+  "shortcut_act_setParagraph": {
+    "zh-cn": "段落",
+    "ja": "段落",
+    "ko": "단락",
+    "ru": "Абзац",
+    "en": "Paragraph",
+    "fr": "Paragraphe"
+  },
+  "shortcut_act_setCodeBlock": {
+    "zh-cn": "代码块",
+    "ja": "コードブロック",
+    "ko": "코드 블록",
+    "ru": "Блок кода",
+    "en": "Code Block",
+    "fr": "Bloc de code"
+  },
+  "shortcut_act_wrapInBlockquote": {
+    "zh-cn": "引用",
+    "ja": "引用",
+    "ko": "인용",
+    "ru": "Цитата",
+    "en": "Blockquote",
+    "fr": "Citation"
+  },
+  "shortcut_act_wrapInBulletList": {
+    "zh-cn": "无序列表",
+    "ja": "箇条書き",
+    "ko": "글머리 기호 목록",
+    "ru": "Маркированный список",
+    "en": "Bullet List",
+    "fr": "Liste à puces"
+  },
+  "shortcut_act_wrapInOrderedList": {
+    "zh-cn": "有序列表",
+    "ja": "番号付きリスト",
+    "ko": "번호 매기기 목록",
+    "ru": "Нумерованный список",
+    "en": "Ordered List",
+    "fr": "Liste ordonnée"
+  },
+  "shortcut_act_liftBlock": {
+    "zh-cn": "取消嵌套",
+    "ja": "ネスト解除",
+    "ko": "내어쓰기",
+    "ru": "Уменьшить отступ",
+    "en": "Lift Block",
+    "fr": "Désimbiquer"
+  },
+  "shortcut_act_insertHorizontalRule": {
+    "zh-cn": "分割线",
+    "ja": "水平線",
+    "ko": "가로선",
+    "ru": "Горизонтальная линия",
+    "en": "Horizontal Rule",
+    "fr": "Règle horizontale"
+  },
+  "shortcut_act_insertTable": {
+    "zh-cn": "表格",
+    "ja": "表",
+    "ko": "표",
+    "ru": "Таблица",
+    "en": "Table",
+    "fr": "Tableau"
+  },
+  "shortcut_act_insertMathBlock": {
+    "zh-cn": "数学公式",
+    "ja": "数式",
+    "ko": "수식",
+    "ru": "Математическая формула",
+    "en": "Math Formula",
+    "fr": "Formule mathématique"
+  },
+  "shortcut_act_toggleSourceView": {
+    "zh-cn": "源码视图",
+    "ja": "ソースビュー",
+    "ko": "소스 보기",
+    "ru": "Исходный код",
+    "en": "Source View",
+    "fr": "Vue source"
+  },
+  "shortcut_act_undo": {
+    "zh-cn": "撤销",
+    "ja": "元に戻す",
+    "ko": "실행 취소",
+    "ru": "Отменить",
+    "en": "Undo",
+    "fr": "Annuler"
+  },
+  "shortcut_act_redo": {
+    "zh-cn": "重做",
+    "ja": "やり直し",
+    "ko": "다시 실행",
+    "ru": "Повторить",
+    "en": "Redo",
+    "fr": "Rétablir"
+  },
   "mmlgie5": {
     "zh-cn": "自定义主题",
     "ja": "テーマをカスタマイズします",

@@ -14,7 +14,7 @@ const {
   updateShortcut,
   resetShortcut,
   resetAll,
-  CATEGORY_LABELS,
+  categoryLabels,
 } = useShortcutConfig();
 
 // 搜索状态
@@ -122,7 +122,7 @@ function toggleCategory(cat: ShortcutCategory) {
               class="iconfont icon-arrow-right"
               :class="{ expanded: expandedCategories.has(cat) }"
             ></span>
-            <span class="category-label">{{ CATEGORY_LABELS[cat] }}</span>
+            <span class="category-label">{{ categoryLabels[cat] }}</span>
             <span class="category-count">{{ groupedShortcuts(cat).length }}</span>
           </div>
           <div class="category-items" :class="{ expanded: expandedCategories.has(cat) }">

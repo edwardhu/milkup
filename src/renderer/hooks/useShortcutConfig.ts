@@ -16,6 +16,8 @@ export function useShortcutConfig() {
     return DEFAULT_SHORTCUTS.map((def) => ({
       ...def,
       key: customMap[def.id] || def.defaultKey,
+      // 动态翻译 label
+      label: globalThis.$t ? globalThis.$t(`shortcut_act_${def.id}`, def.label) : def.label,
     }));
   });
 
@@ -57,7 +59,7 @@ export function useShortcutConfig() {
     return conflicting
       .filter((cid) => cid !== id)
       .map((cid) => {
-        const def = DEFAULT_SHORTCUTS.find((d) => d.id === cid);
+        const def = shortcuts.value.find((d) => d.id === cid);
         return def?.label || cid;
       });
   }
@@ -87,6 +89,17 @@ export function useShortcutConfig() {
     config.value = { ...config.value, shortcuts: {} };
   }
 
+  // 动态翻译分类名称
+  const categoryLabels = computed(() => {
+    const labels: Record<string, string> = {};
+    for (const key in CATEGORY_LABELS) {
+      labels[key] = globalThis.$t
+        ? globalThis.$t(`shortcut_cat_${key}`, CATEGORY_LABELS[key])
+        : CATEGORY_LABELS[key];
+    }
+    return labels;
+  });
+
   return {
     shortcuts,
     conflicts,
@@ -95,7 +108,7 @@ export function useShortcutConfig() {
     updateShortcut,
     resetShortcut,
     resetAll,
-    CATEGORY_LABELS,
+    categoryLabels,
   };
 }
 
